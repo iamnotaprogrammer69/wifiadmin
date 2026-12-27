@@ -16,7 +16,7 @@ The agent cannot run commands on your home computer or home network. You run the
 
 ## Prerequisites
 
-- Python 3.11+ and [uv](https://docs.astral.sh/uv/)
+- Python 3.12–3.14 and [uv](https://docs.astral.sh/uv/) (mistralai-agents requires Python >=3.12,<3.15)
 - A running Docker daemon (the agent's sessions run in a local Docker container via `LocalDockerSandbox`, which holds the skill files)
 - The `mistral` CLI and the `mistralai-agents` package (installed by `uv sync`)
 - A `MISTRAL_API_KEY` whose user has a workspace role with Workflows access (Developer or Workspace Contributor)
