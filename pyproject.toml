@@ -1,0 +1,18 @@
+[project]
+name = "wifiadmin"
+version = "0.1.0"
+description = "Home-admin agent (Mistral Agents SDK): guided, read-only home Wi-Fi security checks with Google Docs review reports"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mistralai-agents>=1.2,<2",
+    "docker>=7",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
